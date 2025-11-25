@@ -1,0 +1,10 @@
+replicaCount: 1
+image:
+  repository: yourdockerhubuser/node-minikube-app
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 3000
+
